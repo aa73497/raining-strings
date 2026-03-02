@@ -1,7 +1,6 @@
 #include <iostream>
-
 #include "src/raining.hpp"
-
+using namespace std;
 int main() {
-  // Your driver program goes here
+  listout();
 }
