@@ -37,4 +37,5 @@ void listout() {
             getline(cin, temp_name);
         }
     }
+    cout<< endl << "Thanks for using the Business Sorting Program." << endl;
 }
